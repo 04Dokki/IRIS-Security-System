@@ -1,0 +1,5 @@
+DEVICE IP      Wifi address
+MQTT_BROKER    e1393d9ce9264ca7adaa23b46c853e66.s1.eu.hivemq.cloud
+MQTT_PORT      8883
+MQTT_USERNAME "iris-device"
+MQTT_PASSWORD "Irisdevice"
